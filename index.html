@@ -74,7 +74,7 @@
 					<h2>Getting started</h2>
 				</a>
 				<p>Install via yarn/npm:</p>
-				<pre><code class="language-sh">yarn add bgl-blockchain-sdk <span class="hljs-comment"># npm i </span>
+				<pre><code class="language-sh">yarn add bitgesell-blockchain-sdk <span class="hljs-comment"># npm i bitgesell-blockchain-sdk</span>
 </code></pre>
 				<a href="#initialization" id="initialization" style="color: inherit; text-decoration: none;">
 					<h3>Initialization</h3>
@@ -102,7 +102,7 @@
 				<a href="#query-transactions" id="query-transactions" style="color: inherit; text-decoration: none;">
 					<h3>Query Transactions</h3>
 				</a>
-				<p>To query transacton by the transaction <code>hash</code>:</p>
+				<p>To query a transaction by the transaction <code>hash</code>:</p>
 				<pre><code class="language-javascript">(<span class="hljs-keyword">async</span>() =&gt; {
     <span class="hljs-keyword">const</span> txHash = <span class="hljs-string">&#x27;a transaction hash&#x27;</span>
     <span class="hljs-keyword">const</span> transaction = <span class="hljs-keyword">await</span> bitgesellBlockchainSDK.tx.getTransactionByHash(txHash)

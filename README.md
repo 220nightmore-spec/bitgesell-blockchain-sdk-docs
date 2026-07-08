@@ -1,6 +1,6 @@
 # `bitgesell-blockchain-sdk` Docs
 
-A comprehensive documentation for Bitgesell Bockchain SDK updated on each major release.
+A comprehensive documentation for Bitgesell Blockchain SDK updated on each major release.
 
 ## Getting started with the SDK
 
@@ -39,7 +39,7 @@ const bitgesellBlockchainSDK = new BitgesellBlockchainSDK(sdkConfig)
 ## A few examples
 
 ### Query Transactions
-To query transacton by the transaction `hash`:
+To query a transaction by the transaction `hash`:
 
 ```javascript
 (async() => {

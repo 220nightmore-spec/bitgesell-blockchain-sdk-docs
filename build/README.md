@@ -40,7 +40,7 @@ const sdkConfig = {
 const bitgesellBlockchainSDK = new BitgesellBlockchainSDK(sdkConfig)
 ```
 ### Query Transactions
-To query transacton by the transaction `hash`:
+To query a transaction by the transaction `hash`:
 
 ```javascript
 (async() => {
